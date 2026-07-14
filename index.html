@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Task Management Terminal</h2>
+        
+        <form id="task-form" class="panel">
+            <h3>Create New Task Card</h3>
+            <div class="form-control">
+                <label for="task-title">Task Title</label>
+                <input type="text" id="task-title" placeholder="e.g., Debug user authentication" required />
+            </div>
+            
+            <div class="form-control">
+                <label for="task-priority">Priority Metric</label>
+                <select id="task-priority">
+                    <option value="🔴 High">High Priority</option>
+                    <option value="🟡 Medium">Medium Priority</option>
+                    <option value="🟢 Low">Low Priority</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Push to Registry</button>
+        </form>
+
+        <div class="registry-section">
+            <div class="registry-header">
+                <h3>Active Tasks</h3>
+                <span id="task-counter">Total Items: 0</span>
+            </div>
+            <div id="task-grid" class="task-grid">
+                </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
